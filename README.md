@@ -17,3 +17,13 @@
 - **PHP Intellisense** – Damjan Cvetko  
 - **Tailwind CSS Intellisense** – Tailwind Labs  
 - **Vue (Official)** – Vue  
+
+### Node.JS
+
+- **Express js 4 snippets** – Guray yarar
+- **Express js sinippets**  - Xpertpk
+- **Mearn snippets**  - mohamed-khalid
+- **EJS Language support** - DigitalBrainstem
+- **Mongo DB for vs code** - MonogDB
+- **Path Intellisence** - Cristian Kohler
+- **ESLint** - Microsoft
